@@ -2,6 +2,8 @@
 
 A full-stack web application for booking clinic appointments online. Patients can browse doctors and book available time slots, doctors manage their schedules and appointments, and admins manage doctors and oversee the whole clinic. Each role has its own dashboard.
 
+*Group project, built with [Zainab Bibi](https://github.com/codewithzaini).*
+
 ---
 
 ## ✨ Features
