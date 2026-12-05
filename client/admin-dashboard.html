@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Clinic Booking</title>
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Modern Navbar -->
+    <nav class="main-nav">
+        <a href="index.html" class="logo"><i class="fas fa-heartbeat"></i> Admin Portal</a>
+        <div class="nav-links">
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="index.html">View Website</a>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+
+    <div class="dashboard-container">
+
+        <!-- Welcome Header -->
+        <div class="dashboard-header">
+            <div class="welcome-card">
+                <h1>Welcome back, <span id="adminName">Admin</span>! 👋</h1>
+                <p>Manage your clinic, doctors, and appointments all in one place.</p>
+            </div>
+        </div>
+
+        <!-- Stats Section (This is what was missing!) -->
+        <div class="stats-row">
+            <div class="stat-card-dash">
+                <div class="stat-icon">
+                    <i class="fas fa-calendar-check"></i>
+                </div>
+                <div class="stat-info">
+                    <h3 id="totalAppointments">0</h3>
+                    <p>Total Appointments</p>
+                </div>
+            </div>
+            <div class="stat-card-dash">
+                <div class="stat-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div class="stat-info">
+                    <h3 id="pendingAppointments">0</h3>
+                    <p>Pending</p>
+                </div>
+            </div>
+            <div class="stat-card-dash">
+                <div class="stat-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="stat-info">
+                    <h3 id="confirmedAppointments">0</h3>
+                    <p>Confirmed</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Add Doctor Section -->
+        <div
+            style="background: white; padding: 30px; border-radius: var(--radius-lg); margin-bottom: 40px; box-shadow: var(--shadow-md);">
+            <h3 style="margin-top: 0; color: var(--dark); display: flex; align-items: center; gap: 10px;">
+                <i class="fas fa-user-md" style="color: var(--primary);"></i> Add New Doctor
+            </h3>
+            <form id="addDoctorForm">
+                <input type="text" id="docName" placeholder="Full Name" required>
+                <input type="email" id="docEmail" placeholder="Email Address" required>
+                <input type="password" id="docPassword" placeholder="Password" required>
+                <input type="text" id="docPhone" placeholder="Phone Number">
+                <input type="text" id="docSpec" placeholder="Specialization (e.g. Cardiologist)" required>
+                <input type="number" id="docExp" placeholder="Years of Experience" required>
+                <input type="number" id="docFee" placeholder="Consultation Fee ($)" required>
+                <textarea id="docBio" placeholder="Short Bio"></textarea>
+                <div style="grid-column: span 2; display: flex; flex-direction: column; gap: 8px;">
+                    <label style="font-weight: 600; font-size: 14px; color: var(--gray);">Doctor's Picture
+                        (Optional)</label>
+                    <input type="file" id="docImage" accept="image/*" style="padding: 10px; background: white;">
+                </div>
+                <button type="submit">
+                    <i class="fas fa-user-plus"></i> Add Doctor to System
+                </button>
+            </form>
+        </div>
+
+        <!-- Appointments Table Section -->
+        <div class="section-header">
+            <h2><i class="fas fa-list-alt"></i> All Clinic Appointments</h2>
+        </div>
+
+        <table class="data-table" id="appointmentsTable">
+            <thead>
+                <tr>
+                    <th>Patient Name</th>
+                    <th>Doctor</th>
+                    <th>Specialization</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="appointmentsBody">
+                <tr>
+                    <td colspan="7" class="loading-state"><i class="fas fa-spinner fa-spin"></i> Loading appointments...
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+    <script src="js/admin.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

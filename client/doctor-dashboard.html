@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard - Clinic Booking</title>
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Modern Navbar -->
+    <nav class="main-nav">
+        <a href="index.html" class="logo"><i class="fas fa-heartbeat"></i> Doctor Portal</a>
+        <div class="nav-links">
+            <a href="doctor-dashboard.html">Dashboard</a>
+            <a href="index.html">View Website</a>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+
+    <div class="dashboard-container">
+
+        <!-- Welcome Header -->
+        <div class="dashboard-header">
+            <div class="welcome-card">
+                <h1>Welcome back, <span id="doctorName">Doctor</span>! 👋</h1>
+                <p id="doctorSpec">Specialization</p>
+            </div>
+        </div>
+
+        <!-- Stats Section -->
+        <div class="stats-row">
+            <div class="stat-card-dash">
+                <div class="stat-icon">
+                    <i class="fas fa-calendar-check"></i>
+                </div>
+                <div class="stat-info">
+                    <h3 id="totalAppointments">0</h3>
+                    <p>Total Appointments</p>
+                </div>
+            </div>
+            <div class="stat-card-dash">
+                <div class="stat-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div class="stat-info">
+                    <h3 id="pendingAppointments">0</h3>
+                    <p>Pending</p>
+                </div>
+            </div>
+            <div class="stat-card-dash">
+                <div class="stat-icon">
+                    <span style="font-size: 53px;">✅</span>
+                </div>
+                <div class="stat-info">
+                    <h3 id="confirmedAppointments">0</h3>
+                    <p>Confirmed</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Appointments Table Section -->
+        <div class="section-header">
+            <h2><i class="fas fa-list-alt"></i> My Patient Appointments</h2>
+        </div>
+
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Patient Name</th>
+                    <th>Contact</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="appointmentsBody">
+                <tr>
+                    <td colspan="6" class="loading-state"><i class="fas fa-spinner fa-spin"></i> Loading appointments...
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+    <script src="js/doctor.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

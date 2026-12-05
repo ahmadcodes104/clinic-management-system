@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Doctors - Clinic Booking</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="main-nav">
+        <a href="index.html" class="logo"><i class="fas fa-heartbeat"></i> Clinic Booking</a>
+        <div class="nav-links" id="navLinks"></div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header-small">
+        <h1><i class="fas fa-user-md"></i> Find Your Doctor</h1>
+        <p>Browse our network of experienced healthcare professionals</p>
+    </header>
+
+    <!-- Search and Filter -->
+    <div class="search-filter-section">
+        <div class="container">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchDoctor" placeholder="Search by doctor name or specialization...">
+            </div>
+            <div class="filter-options">
+                <select id="specializationFilter">
+                    <option value="">All Specializations</option>
+                    <option value="Cardiology">Cardiology</option>
+                    <option value="Neurology">Neurology</option>
+                    <option value="Orthopedics">Orthopedics</option>
+                    <option value="Pediatrics">Pediatrics</option>
+                    <option value="Dermatology">Dermatology</option>
+                </select>
+                <select id="sortBy">
+                    <option value="name">Sort by Name</option>
+                    <option value="experience">Sort by Experience</option>
+                    <option value="fee-low">Fee: Low to High</option>
+                    <option value="fee-high">Fee: High to Low</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- Doctors Grid -->
+    <div class="container">
+        <div class="doctors-grid" id="doctorsGrid">
+            <!-- Loading State -->
+            <div class="loading-state">
+                <i class="fas fa-spinner fa-spin"></i>
+                <p>Loading doctors...</p>
+            </div>
+        </div>
+        
+        <!-- Empty State -->
+        <div class="empty-state" id="emptyState" style="display: none;">
+            <i class="fas fa-search"></i>
+            <h3>No doctors found</h3>
+            <p>Try adjusting your search or filters</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3><i class="fas fa-heartbeat"></i> Clinic Booking</h3>
+                <p>Providing exceptional healthcare services with a patient-first approach.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="doctors.html">Find Doctors</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul class="contact-info">
+                    <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-envelope"></i> info@clinic.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Clinic Booking. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/doctors.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

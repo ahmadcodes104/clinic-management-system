@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Profile - Clinic Booking</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="main-nav">
+        <a href="index.html" class="logo"><i class="fas fa-heartbeat"></i> Clinic Booking</a>
+        <div class="nav-links" id="navLinks"></div>
+    </nav>
+
+    <div class="doctor-profile-container">
+        <!-- Doctor Header -->
+        <div class="doctor-header">
+            <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1200&q=80" alt="Clinic" class="doctor-banner">
+            <div class="doctor-info-card">
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=300&q=80" alt="Doctor" class="doctor-profile-img">
+                <div class="doctor-details">
+                    <h1 id="doctorName">Loading...</h1>
+                    <p class="doctor-spec" id="doctorSpec"></p>
+                    <div class="doctor-meta">
+                        <span><i class="fas fa-briefcase"></i> <span id="doctorExp"></span> years experience</span>
+                        <span><i class="fas fa-dollar-sign"></i> <span id="doctorFee"></span> consultation fee</span>
+                        <span><i class="fas fa-star"></i> 4.9 rating</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="booking-section">
+            <div class="container">
+                <div class="booking-grid">
+                    <!-- Doctor Bio -->
+                    <div class="doctor-bio-card">
+                        <h3><i class="fas fa-user"></i> About Dr. <span id="bioName"></span></h3>
+                        <p id="doctorBio">Loading bio...</p>
+                        
+                        <h3><i class="fas fa-certificate"></i> Specializations</h3>
+                        <div class="specialization-tags" id="specializationTags">
+                            <!-- Tags will be inserted here -->
+                        </div>
+                    </div>
+
+                    <!-- Booking Form -->
+                    <div class="booking-card">
+                        <h3><i class="fas fa-calendar-alt"></i> Book an Appointment</h3>
+                        
+                        <div class="booking-form">
+                            <div class="form-group">
+                                <label>Select Date</label>
+                                <input type="date" id="bookingDate" class="date-input">
+                            </div>
+
+                            <div class="form-group">
+                                <label>Available Time Slots</label>
+                                <div class="slots-container" id="slotsContainer">
+                                    <p class="text-muted">Select a date to view available slots</p>
+                                </div>
+                            </div>
+
+                            <button class="btn-book-appointment" id="bookBtn" disabled>
+                                <i class="fas fa-calendar-check"></i> Confirm Booking
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/booking.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
